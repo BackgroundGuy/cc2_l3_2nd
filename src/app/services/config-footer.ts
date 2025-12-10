@@ -4,7 +4,7 @@ import { Injectable } from '@angular/core';
     providedIn: 'root'
 })
 export class FooterConfigService {
-    private content: string = '© 2025 Your Company Name. All rights reserved.';
+    private content: string = '2025 test. réservé ou jsp.';
 
     getFooterContent(): string {
         return this.content;
